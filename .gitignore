@@ -1,0 +1,10 @@
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 流水线生成产物（视频、切片、原始数据，约 41MB）
+output/
+
+# TRAE 本地生成文件（不参与版本控制）
+.screenshots/
+.trae-html-share-packages/
